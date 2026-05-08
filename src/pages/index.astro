@@ -1,0 +1,336 @@
+---
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Ogden's Flooring & Design | Partnership is the Product</title>
+    <meta name="description" content="Ogden's Flooring/Design partners with owners, operators, and distributors to standardize flooring across portfolios — reducing rebids, delays, and decision fatigue at scale." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <!-- Top info bar -->
+    <div class="topbar">
+      <a href="mailto:connect@ogdens.com">✉ connect@ogdens.com</a>
+      <a href="tel:6197423310">📞 (619) 742-3310</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Ogden's Flooring</a>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/commercial">Commercial Partnerships</a></li>
+          <li><a href="/residential">Residential Partnerships</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact Us</a></li>
+        </ul>
+        <a href="/book" class="nav-cta">Book Appointment</a>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Premium Flooring &amp; Carpet Partnerships, Perfected for Every Space</p>
+        <h1 class="hero-headline">
+          <span class="gold">Partnership</span> is the Product.<br />
+          Flooring is the Medium.
+        </h1>
+        <p class="hero-sub">
+          Ogden's Flooring/Design partners with owners, operators, and distributors to standardize
+          flooring across portfolios — reducing rebids, delays, and decision fatigue at scale.
+        </p>
+        <form class="hero-form" action="/book" method="GET">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="tel" name="phone" placeholder="Phone number" required />
+          <button type="submit">Book a Consultation</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Partnership tiles -->
+    <section class="partnerships">
+      <h2>Which Partnership Works for You?</h2>
+      <div class="tiles">
+
+        <div class="tile">
+          <div class="tile-icon">🤝</div>
+          <h3>Referral Partner</h3>
+          <p>Send us clients and earn on every project. No overhead, no inventory — just a trusted referral relationship that pays.</p>
+          <a href="/referral" class="tile-link">Learn more →</a>
+        </div>
+
+        <div class="tile">
+          <div class="tile-icon">🏗️</div>
+          <h3>Project Partner</h3>
+          <p>Work with us on a per-project basis. We handle flooring sourcing, spec, and delivery so you can focus on the build.</p>
+          <a href="/project" class="tile-link">Learn more →</a>
+        </div>
+
+        <div class="tile">
+          <div class="tile-icon">📈</div>
+          <h3>Growth Partner</h3>
+          <p>A deep, ongoing partnership for operators scaling across portfolios. Standardized specs, volume pricing, and dedicated support.</p>
+          <a href="/growth" class="tile-link">Learn more →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <strong>Ogden's Flooring &amp; Design</strong>
+          <p>482 Industrial Parkway, CA</p>
+        </div>
+        <div>
+          <a href="mailto:connect@ogdens.com">connect@ogdens.com</a><br />
+          <a href="tel:6197423310">(619) 742-3310</a>
+        </div>
+        <div>
+          <a href="/commercial">Commercial Partnerships</a><br />
+          <a href="/residential">Residential Partnerships</a><br />
+          <a href="/about">About Us</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 Ogden's Flooring &amp; Design. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #1B2D4F;
+    background: #fff;
+  }
+
+  a { text-decoration: none; color: inherit; }
+
+  /* Top bar */
+  .topbar {
+    background: #1B2D4F;
+    color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    padding: 0.5rem 2rem;
+    font-size: 0.85rem;
+  }
+  .topbar a { color: #fff; }
+  .topbar a:hover { color: #F5B731; }
+
+  /* Nav */
+  .nav {
+    background: #fff;
+    border-bottom: 1px solid #e8e8e8;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  .nav-logo {
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: #1B2D4F;
+    white-space: nowrap;
+  }
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex: 1;
+  }
+  .nav-links a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #1B2D4F;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: #F5B731; }
+  .nav-cta {
+    background: #F5B731;
+    color: #1B2D4F;
+    font-weight: 700;
+    padding: 0.6rem 1.4rem;
+    border-radius: 50px;
+    white-space: nowrap;
+    transition: background 0.2s;
+  }
+  .nav-cta:hover { background: #e0a520; }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(27, 45, 79, 0.62);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    color: #fff;
+  }
+  .hero-eyebrow {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+  }
+  .hero-headline {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+  }
+  .gold { color: #F5B731; }
+  .hero-sub {
+    font-size: 1.05rem;
+    max-width: 650px;
+    opacity: 0.88;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+  .hero-form {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .hero-form input {
+    padding: 0.85rem 1.25rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-family: inherit;
+    min-width: 200px;
+    outline: none;
+  }
+  .hero-form input:focus { box-shadow: 0 0 0 3px #F5B731; }
+  .hero-form button {
+    background: #F5B731;
+    color: #1B2D4F;
+    border: none;
+    padding: 0.85rem 1.75rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  .hero-form button:hover { background: #e0a520; }
+
+  /* Partnerships */
+  .partnerships {
+    background: #1B2D4F;
+    padding: 5rem 2rem;
+    text-align: center;
+    color: #fff;
+  }
+  .partnerships h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    color: #F5B731;
+    margin-bottom: 3rem;
+  }
+  .tiles {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .tile {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    text-align: left;
+    transition: background 0.2s;
+  }
+  .tile:hover { background: rgba(255,255,255,0.1); }
+  .tile-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .tile h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #F5B731;
+    margin-bottom: 0.75rem;
+  }
+  .tile p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-bottom: 1.25rem;
+  }
+  .tile-link {
+    color: #F5B731;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+  }
+  .tile-link:hover { opacity: 0.75; }
+
+  /* Footer */
+  .footer {
+    background: #111c2e;
+    color: rgba(255,255,255,0.7);
+    padding: 3rem 2rem 1.5rem;
+  }
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  .footer-inner strong { color: #fff; display: block; margin-bottom: 0.5rem; }
+  .footer-inner p, .footer-inner a { font-size: 0.9rem; line-height: 2; }
+  .footer-inner a:hover { color: #F5B731; }
+  .footer-copy {
+    text-align: center;
+    font-size: 0.8rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 1.5rem;
+  }
+
+  /* Mobile */
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .topbar { justify-content: center; gap: 1rem; }
+    .hero-form { flex-direction: column; }
+    .hero-form input, .hero-form button { width: 100%; }
+  }
+</style>
